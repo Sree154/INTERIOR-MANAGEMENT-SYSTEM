@@ -1,0 +1,81 @@
+/* Gallery Section */
+.gallery-area {
+  background-color: #f9fafb;
+  padding: 50px 20px;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Container */
+.gallery-area .container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* Gallery row - fixed one row */
+.gallery-row {
+  display: flex;
+  flex-wrap: nowrap;          /* single row only */
+  gap: 20px;
+}
+
+/* Each image box */
+.col-md-8,
+.col-md-4 {
+  flex: 1;                    /* all equal width */
+  max-width: 25%;
+}
+
+/* Card */
+.gallery-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+  background: #000;
+}
+
+/* ✅ Full image show - No cutting */
+.gallery-card img {
+  width: 100%;
+  height: auto;               /* this is important */
+  object-fit: contain;        /* image full view */
+  display: block;
+  background: #000;
+}
+
+.he2 {
+    font-size: 2.5rem;
+    font-weight: 600;
+    color: #000000;
+    margin-bottom: 10px;
+    justify-content: center;
+    margin-left: 213px;
+}
+/* Overlay */
+.gallery-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 15px;
+  opacity: 0;
+  transition: 0.3s ease;
+}
+
+.gallery-card:hover .gallery-overlay {
+  opacity: 1;
+}
+
+/* ✅ Mobile support */
+@media (max-width: 768px) {
+  .gallery-row {
+    flex-wrap: wrap;
+  }
+
+  .col-md-8,
+  .col-md-4 {
+    max-width: 100%;
+  }
+}

@@ -1,0 +1,137 @@
+/* Navbar Header */
+.navbar-header {
+position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: #1f2937;
+    color: white;
+    padding: 10px 20px;
+    z-index: 999;
+    height: 10%;
+}
+
+/* Nav Container */
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-right: 200px;
+}
+
+/* Logo */
+.logo img {
+  width: 120px;   /* 👉 Logo size reduced */
+  height: auto;
+  margin-bottom: 15px;
+}
+
+/* Hamburger Icon */
+.hamburger {
+  display: none;
+  cursor: pointer;
+  font-size: 1.8rem;
+}
+
+/* Nav Links */
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 67px;
+  margin-bottom: 11%;
+  margin-left: 167px;
+}
+
+.nav-links ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links ul li {
+  position: relative;
+}
+
+.nav-links ul li a,
+.nav-links ul li span {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.nav-links ul li .dropdown-menu {
+  display: none;
+  position: absolute;
+  background-color: #111827;
+  top: 100%;
+  left: 0;
+  padding: 10px;
+  border-radius: 5px;
+  min-width: 150px;
+  z-index: 10;
+}
+
+.nav-links ul li:hover .dropdown-menu {
+  display: block;
+}
+
+.nav-links ul li .dropdown-menu li {
+  margin: 5px 0;
+}
+
+/* Login Button */
+.login-btn {
+  margin-left: auto; /* Push button to the far right */
+  background-color: #facc15;
+  color: #1f2937;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 5px;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .hamburger {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+    background-color: #1f2937;
+    margin-top: 10px;
+    gap: 10px;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .nav-links ul {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .nav-links ul li .dropdown-menu {
+    position: static;
+    padding-left: 10px;
+  }
+
+  .login-btn {
+    margin-left: 0;
+    width: 90%;
+    align-self: center;
+  }
+}
+
+/* Body padding to prevent content hidden under navbar */
+body {
+  padding-top: 60px; 
+}

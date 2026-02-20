@@ -1,0 +1,181 @@
+.hero-section {
+    padding: 12px 28px;
+    font-size: 1rem;
+    background: #ffffff;
+    border: none;
+    width: 100%;
+    margin-bottom: 132px;
+    height: 420px;
+    cursor: pointer;
+    color: #020202;
+    font-weight: 600;
+    transition: 0.3s;
+
+    /* ADDED FOR CENTER ALIGN */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    background-size: cover;       /* IMAGE FULL FIT */
+    background-position: center;  /* CENTER IMAGE */
+    background-repeat: no-repeat;
+}
+
+
+
+.hero-title{
+    margin-top: 10px;
+}
+
+.hero-btn:hover {
+background: #d2d2d2;
+color: black;
+transform: translateY(-3px);
+}
+
+
+.hero-desc {
+    margin-top: 15px;
+}
+
+.hero-btn {
+    margin-top: 25px;
+    padding: 12px 28px;
+    font-size: 1.1rem;
+    background-color: #050505;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+
+
+/* KEYFRAME ANIMATIONS */
+
+
+@keyframes fadeInBg {
+from { opacity: 0; }
+to { opacity: 1; }
+}
+
+
+@keyframes fadeInOverlay {
+from { opacity: 0; }
+to { opacity: 1; }
+}
+
+
+@keyframes slideUp {
+from { transform: translateY(30px); opacity: 0; }
+to { transform: translateY(0); opacity: 1; }
+}
+
+
+@keyframes fadeInUp {
+from { opacity: 0; transform: translateY(25px); }
+to { opacity: 1; transform: translateY(0); }
+}
+
+
+/* ========================= */
+/* RESPONSIVE DESIGN */
+/* ========================= */
+
+
+@media (max-width: 1024px) {
+.hero-title { font-size: 3rem; }
+.hero-desc { font-size: 1.1rem; }
+}
+
+
+@media (max-width: 768px) {
+.hero-title { font-size: 2.5rem; }
+.hero-desc { font-size: 1rem; }
+.hero-btn { padding: 10px 24px; }
+}
+
+
+@media (max-width: 480px) {
+.hero-title { font-size: 2rem; }
+.hero-desc { font-size: 0.95rem; padding: 0 10px; }
+.hero-btn { padding: 9px 20px; font-size: 0.9rem; }
+}
+
+
+
+.hero {
+transform: translateY(-40px);
+opacity: 0;
+}
+to {
+transform: translateY(0);
+opacity: 1;
+}
+
+
+@keyframes fadeUp {
+from {
+transform: translateY(40px);
+opacity: 0;
+}
+to {
+transform: translateY(0);
+opacity: 1;
+}
+}
+
+
+@keyframes float {
+0% { transform: translateY(0); }
+50% { transform: translateY(-25px); }
+100% { transform: translateY(0); }
+}
+
+
+/* MEDIA QUERIES for Responsive Design */
+
+
+@media (max-width: 1024px) {
+.hero h1 {
+font-size: 2.6rem;
+}
+.hero p {
+font-size: 1.1rem;
+}
+}
+
+
+@media (max-width: 768px) {
+.hero h1 {
+font-size: 2.2rem;
+}
+.hero p {
+font-size: 1rem;
+}
+.hero button {
+font-size: 1rem;
+padding: 10px 22px;
+}
+}
+
+
+@media (max-width: 480px) {
+.hero h1 {
+font-size: 1.8rem;
+}
+.hero p {
+font-size: 0.9rem;
+}
+.hero::before,
+.hero::after {
+width: 150px;
+height: 150px;
+}
+.hero button {
+font-size: 0.9rem;
+padding: 8px 18px;
+}
+}

@@ -1,0 +1,58 @@
+{
+  "signature-drapes": [
+    {
+      "id": "sd1",
+      "name": "Silk Signature Drape",
+      "image": "/assets/products/sd1.jpg",
+      "description": "Premium silk drape with embroidery details.",
+      "price": 2499,
+      "rating": 4.6
+    },
+    {
+      "id": "sd2",
+      "name": "Handloom Drape",
+      "image": "/assets/products/sd2.jpg",
+      "description": "Classic handloom style signature drape.",
+      "price": 1999,
+      "rating": 4.3
+    }
+  ],
+  "dresses": [
+    {
+      "id": "d1",
+      "name": "Evening Gown",
+      "image": "/assets/products/d1.jpg",
+      "description": "Elegant evening gown with flare.",
+      "price": 3499,
+      "rating": 4.7
+    },
+    {
+      "id": "d2",
+      "name": "Casual Midi Dress",
+      "image": "/assets/products/d2.jpg",
+      "description": "Comfortable daily wear midi dress.",
+      "price": 1499,
+      "rating": 4.2
+    }
+  ],
+  "co-ords": [
+    {
+      "id": "c1",
+      "name": "Linen Co-ord Set",
+      "image": "/assets/products/c1.jpg",
+      "description": "Breathable linen top and matching pants.",
+      "price": 2199,
+      "rating": 4.4
+    }
+  ],
+  "lehenga-sets": [
+    {
+      "id": "l1",
+      "name": "Bridal Lehenga Set",
+      "image": "/assets/products/l1.jpg",
+      "description": "Ornate bridal lehenga with dupatta.",
+      "price": 15999,
+      "rating": 4.9
+    }
+  ]
+}

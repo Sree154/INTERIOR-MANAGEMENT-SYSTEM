@@ -1,0 +1,103 @@
+/* Reset */
+* { box-sizing: border-box; margin:0; padding:0; }
+html, body, #root { height:100%; font-family:Inter, Arial, sans-serif; margin-bottom: 11px; }
+
+.login-page {
+    min-height: 111%;
+    width: 421%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #000;
+    padding: 24px;
+  margin-top: -63px;
+}
+
+/* Panel */
+.login-panel {
+  max-width:362px;
+  width:100%;
+  background:#fff;
+  border-radius:8px;
+  padding:24px;
+  box-shadow:0 10px 30px rgba(0,0,0,0.5);
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+}
+
+/* Title */
+.login-title { font-size:28px; font-weight:700; color:#000; margin-bottom:12px; text-align:center; }
+.subtext { font-size:14px; margin-bottom:20px; color:#555; text-align:center; }
+.subtext a { color:#6f46ff; text-decoration:none; font-weight:600; }
+.subtext a:hover { text-decoration:underline; }
+
+/* Form vertical layout */
+.login-form {
+  width:100%;
+  display:flex;
+  flex-direction:column;
+  gap:16px;
+}
+
+/* Input with icon wrapper */
+.input-wrapper {
+  position:relative;
+  display:flex;
+  align-items:center;
+}
+.input-wrapper input {
+  width:100%;
+  padding:10px 10px 10px 36px;
+  border:1px solid #ccc;
+  border-radius:4px;
+  font-size:14px;
+}
+.input-icon {
+  position:absolute;
+  left:10px;
+  display:flex;
+  align-items:center;
+}
+
+/* Login button full width */
+.login-btn {
+  margin-top:12px;
+  width:100%;
+  padding:10px;
+  background-color:#6f46ff;
+  color:#fff;
+  border:none;
+  border-radius:4px;
+  cursor:pointer;
+  font-size:16px;
+}
+.login-btn:hover { background-color:#5933cc; }
+
+/* Social buttons row */
+.socials {
+  display:flex;
+  gap:10px;
+  margin-top:16px;
+  width:100%;
+  justify-content:center;
+}
+.social-btn {
+  display:flex;
+  align-items:center;
+  gap:6px;
+  padding:6px 12px;
+  border-radius:4px;
+  border:1px solid #000000;
+  background-color:#ffffff;
+  color: black;
+  cursor:pointer;
+  font-size:12px;
+}
+.social-btn:hover { background-color:#e0e0e0; }
+.social-btn .icon { display:flex; align-items:center; }
+
+/* Forgot password */
+.forgot-row { margin-top:12px; text-align:right; width:100%; }
+.forgot-row a { font-size:12px; color:#555; text-decoration:none; }
+.forgot-row a:hover { text-decoration:underline; }
